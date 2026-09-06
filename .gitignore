@@ -1,0 +1,35 @@
+# Gebaute Programme, Pakete, Sicherungen
+fertig/
+paket/
+sicherung/
+__pycache__/
+*.pyc
+
+# Nachbau: Binaerdateien, Bildschirmfotos, Laufdaten
+_nachbau/bin/
+_nachbau/bilder/
+_nachbau/daten/
+_nachbau/_lauf.txt
+
+# Verworfenes
+_rechner_verworfen/
+
+# Private Bibeltexte (Schlachter 2000, urheberrechtlich geschuetzt) und ihre Ableitungen
+daten_privat/
+_bibelwerkzeug/schlachter2000.txt
+_bibelwerkzeug/bibel_final.json
+_bibelwerkzeug/psalmen_gebete.json
+_bibelwerkzeug/stellen_ergebnis.json
+_bibelwerkzeug/glaube_daten_alt.py
+
+# Grosse gemeinfreie Rohtexte (selbst herunterladen, siehe _bibelwerkzeug/LIESMICH.md)
+_bibelwerkzeug/kjv.txt
+_bibelwerkzeug/luther1912_roh/
+
+# Private Werkzeugkette fuer die Schlachter-Fassung (enthaelt Textproben der Uebersetzung)
+_bibelwerkzeug/stellen.py
+_bibelwerkzeug/staerke.py
+_bibelwerkzeug/glaube_bauen.py
+_bibelwerkzeug/schlachter_suche.py
+_bibelwerkzeug/schlachter_ort.py
+_bibelwerkzeug/stellen_holen.py

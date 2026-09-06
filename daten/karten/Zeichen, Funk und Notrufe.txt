@@ -1,0 +1,40 @@
+Was bedeutet SOS im Morsecode?	··· −−− ···  —  Drei kurz, drei lang, drei kurz, ohne Pause zwischen den Buchstaben. Es wurde 1906 als Notzeichen festgelegt, weil es leicht zu erkennen ist, nicht als Abkürzung.
+Wie viele Pfiffe, Rufe oder Blitze sind das internationale Notsignal im Gebirge?	Sechs pro Minute, dann eine Minute Pause  —  Sechsmal pro Minute, also alle zehn Sekunden, dann eine Minute Pause. Die Antwort der Retter: dreimal pro Minute.
+Was bedeuten zwei Blitze mit der Taschenlampe als Antwort?	Verstanden  —  Bei einfachen Lichtzeichen gilt: ein Blitz = Ja oder Achtung, zwei = verstanden, viele schnelle Blitze = Notfall.
+Welches Zeichen gilt für Hubschrauber am Boden mit den Armen?	Beide Arme hoch: Y wie Yes, wir brauchen Hilfe  —  Y für Yes, N für No: ein Arm hoch, einer unten heißt: Wir brauchen keine Hilfe.
+Welche Farbe hat ein Signalfeuer, das internationale Seenot anzeigt?	Rot  —  Rote Raketen, rote Handfackeln und orangefarbener Rauch sind Seenotsignale. Weiß warnt vor Kollision, grün ist kein Notsignal.
+Wie schreibt man im Morsealphabet das Wort »Hilfe«?	···· ·· ·−·· ··−· ·  —  H = ····, I = ··, L = ·−··, F = ··−·, E = ·. Zwischen Buchstaben eine kurze Pause, zwischen Wörtern eine längere.
+Ein Kurbelradio empfängt keinen UKW-Sender mehr. Welches Band lohnt der Versuch?	Mittelwelle oder Langwelle, dort reichen Sender hunderte Kilometer  —  Im Notfall senden öffentliche Sender auch auf Mittel- und Langwelle, die weit reichen. Nachts ist der Empfang besser.
+Was ist die Notruf-Frequenz im CB-Funk?	Kanal 9  —  Kanal 9 (27,065 MHz) ist der international übliche Notrufkanal im CB-Funk. Kanal 19 ist der Fernfahrerkanal.
+Womit spiegelt man am Tag ein Signal über Kilometer?	Mit einem Signalspiegel oder einem Spiegel, den Sonnenreflex durch ein V der Finger zielen  —  Ein Sonnenreflex ist bis zu 30 Kilometer weit zu sehen. Durch das V von Daumen und Zeigefinger peilen und den Lichtfleck darauf legen.
+Welche Bodenzeichen liest ein Suchflugzeug am besten?	Große Zeichen aus kontrastreichem Material: V für Hilfe, X für ärztliche Hilfe  —  Zeichen mindestens drei Meter groß, aus Ästen, Steinen oder Kleidung. Drei Feuer im Dreieck gelten ebenfalls als Notsignal.
+Welcher Buchstabe ist − ?	T  —  − ist T. Merkhilfe: Die Zeichenlänge folgt der Häufigkeit im Englischen, E und T sind die kürzesten.
+Wie lautet der Buchstabe D im Morsecode?	−··  —  D = −··. Kurz = ·, lang = −, ein Lang ist so lang wie drei Kurz.
+Welcher Buchstabe ist ··− ?	U  —  ··− ist U. Merkhilfe: Die Zeichenlänge folgt der Häufigkeit im Englischen, E und T sind die kürzesten.
+Welcher Buchstabe ist −·−− ?	Y  —  −·−− ist Y. Merkhilfe: Die Zeichenlänge folgt der Häufigkeit im Englischen, E und T sind die kürzesten.
+Wie lautet der Buchstabe C im Morsecode?	−·−·  —  C = −·−·. Kurz = ·, lang = −, ein Lang ist so lang wie drei Kurz.
+Welcher Buchstabe ist −· ?	N  —  −· ist N. Merkhilfe: Die Zeichenlänge folgt der Häufigkeit im Englischen, E und T sind die kürzesten.
+Wie lautet der Buchstabe S im Morsecode?	···  —  S = ···. Kurz = ·, lang = −, ein Lang ist so lang wie drei Kurz.
+Wie lautet der Buchstabe B im Morsecode?	−···  —  B = −···. Kurz = ·, lang = −, ein Lang ist so lang wie drei Kurz.
+Welcher Buchstabe ist ·− ?	A  —  ·− ist A. Merkhilfe: Die Zeichenlänge folgt der Häufigkeit im Englischen, E und T sind die kürzesten.
+Welcher Buchstabe ist ·−·· ?	L  —  ·−·· ist L. Merkhilfe: Die Zeichenlänge folgt der Häufigkeit im Englischen, E und T sind die kürzesten.
+Welcher Buchstabe ist · ?	E  —  · ist E. Merkhilfe: Die Zeichenlänge folgt der Häufigkeit im Englischen, E und T sind die kürzesten.
+Welcher Buchstabe ist −−· ?	G  —  −−· ist G. Merkhilfe: Die Zeichenlänge folgt der Häufigkeit im Englischen, E und T sind die kürzesten.
+Wie lautet der Buchstabe W im Morsecode?	·−−  —  W = ·−−. Kurz = ·, lang = −, ein Lang ist so lang wie drei Kurz.
+Wie lautet der Buchstabe P im Morsecode?	·−−·  —  P = ·−−·. Kurz = ·, lang = −, ein Lang ist so lang wie drei Kurz.
+Welcher Buchstabe ist ·−−− ?	J  —  ·−−− ist J. Merkhilfe: Die Zeichenlänge folgt der Häufigkeit im Englischen, E und T sind die kürzesten.
+Wie lautet der Buchstabe K im Morsecode?	−·−  —  K = −·−. Kurz = ·, lang = −, ein Lang ist so lang wie drei Kurz.
+Welcher Buchstabe ist −−− ?	O  —  −−− ist O. Merkhilfe: Die Zeichenlänge folgt der Häufigkeit im Englischen, E und T sind die kürzesten.
+Wie lautet der Buchstabe M im Morsecode?	−−  —  M = −−. Kurz = ·, lang = −, ein Lang ist so lang wie drei Kurz.
+Wie lautet der Buchstabe I im Morsecode?	··  —  I = ··. Kurz = ·, lang = −, ein Lang ist so lang wie drei Kurz.
+Wie lautet der Buchstabe X im Morsecode?	−··−  —  X = −··−. Kurz = ·, lang = −, ein Lang ist so lang wie drei Kurz.
+Wer entwickelte den nach ihm benannten Telegrafencode?	Samuel Morse, gemeinsam mit Alfred Vail, um 1838  —  Marconi baute die drahtlose Telegrafie, Bell das Telefon. Der heute gebräuchliche internationale Code ist eine europäische Überarbeitung von 1865.
+Warum ist E im Morsecode nur ein einzelner Punkt?	Weil es der häufigste Buchstabe ist und kurze Zeichen Zeit sparen  —  Morse und Vail zählten die Lettern in einem Setzkasten einer Druckerei. Häufige Buchstaben bekamen kurze Zeichen: eine frühe Form der Datenkompression.
+Was ist die Grundeinheit im Morsecode?	Die Länge eines Punktes; alles andere ist ein Vielfaches davon  —  Strich gleich drei Punkte, Pause im Zeichen ein Punkt, zwischen Buchstaben drei, zwischen Wörtern sieben. Das Verhältnis bleibt, egal wie schnell gegeben wird.
+In welcher Einheit misst man die Gebegeschwindigkeit?	In Wörtern pro Minute, bezogen auf das Wort PARIS  —  PARIS entspricht genau 50 Grundeinheiten. Geübte Funker schaffen 20 bis 30 Wörter je Minute, Weltmeister über 50.
+Wann wurde das Morsen im Seefunk offiziell eingestellt?	1999, mit Einführung des satellitengestützten Seenotsystems  —  Das Global Maritime Distress and Safety System löste es ab. Im Amateurfunk und beim Militär wird Morse weiter benutzt, weil es mit wenig Leistung weit reicht.
+Warum kommt Morsen mit wenig Leistung so weit?	Weil ein schmales Signal weniger Rauschen aufnimmt als Sprache  —  Ein Morsesignal braucht nur wenige hundert Hertz Bandbreite, Sprache das Zehnfache. Deshalb hört man Morse noch, wenn Sprache längst im Rauschen versinkt.
+Was bedeutet das Prozeichen AR?	Ende der Nachricht  —  Gegeben als ·−·−· ohne Pause. KA (−·−·−) eröffnet, AS (·−···) heißt warte, SK beendet die ganze Verbindung.
+Wie gibt man ein Fragezeichen im Morsecode?	··−−··  —  Der Punkt ist ·−·−·−, das Komma −−··−−. Satzzeichen werden im Funkverkehr sparsam verwendet, weil sie lang sind.
+Was ist der Unterschied zwischen SOS und Mayday?	SOS wird getastet oder geblinkt, Mayday gesprochen  —  Beide bedeuten Seenot oder Lebensgefahr. Mayday stammt vom französischen »m'aidez« und wurde 1927 für den Sprechfunk eingeführt.
+Welche Bedeutung hat das internationale Notsignal aus drei gleichen Zeichen?	Drei Feuer, drei Schüsse, drei Rauchsäulen gelten weltweit als Hilferuf  —  Im Gebirge gilt dagegen die Sechsermenge je Minute. Drei gleiche Zeichen als Notruf stammen aus der Seefahrt und der Wildnis Nordamerikas.
