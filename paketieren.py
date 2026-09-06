@@ -5,6 +5,7 @@ daten_bauen.py, glaube_daten.py):
     paket/PocketBook-Apps-DE.zip     deutsche Ausgabe
     paket/PocketBook-Apps-EN.zip     englische Ausgabe
     paket/skripte/                   menue_eintragen.py und geraet_optimieren.py
+    paket/PocketBook-Skripte.zip     dieselben Skripte mit LIESMICH und README
 
 Der Inhalt einer Zip wird auf dem Geraet in den Ordner applications geschoben:
 
@@ -90,7 +91,12 @@ def main():
         "5. Eject the device safely and unplug it. The programs appear under Applications.\n\n"
         "Please read the notices in the Help app (liability, medical, emergency, data).\n"
         "Source code and licence: see README.\n")
-    print("Skripte und LIESMICH in", sk)
+    with zipfile.ZipFile(os.path.join(PAKET, "PocketBook-Skripte.zip"), "w", zipfile.ZIP_DEFLATED) as z:
+        for f in ("LIESMICH.txt", "README.txt"):
+            z.write(os.path.join(PAKET, f), f)
+        for f in sorted(os.listdir(sk)):
+            z.write(os.path.join(sk, f), "skripte/" + f)
+    print("Skripte und LIESMICH in", sk, "und PocketBook-Skripte.zip")
     return 0
 
 
