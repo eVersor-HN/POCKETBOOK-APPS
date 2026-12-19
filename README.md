@@ -2,7 +2,7 @@
 
 Apps for PocketBook e-readers (InkView). 24 programs in German and English: tasks, recipes, emergency card, medicines, sun and moon, games. Offline, no account, no telemetry. MIT.
 
-Version 1.0.0 · PocketBook (firmware 6) · MIT · active
+Version 1.0.0 · PocketBook (firmware 6) · MIT · paused
 
 ## Download
 
