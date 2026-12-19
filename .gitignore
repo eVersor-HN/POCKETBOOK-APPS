@@ -33,3 +33,14 @@ _bibelwerkzeug/glaube_bauen.py
 _bibelwerkzeug/schlachter_suche.py
 _bibelwerkzeug/schlachter_ort.py
 _bibelwerkzeug/stellen_holen.py
+
+# Never in the repository
+.claude/
+CLAUDE.md
+AGENTS.md
+*.keystore
+*.jks
+keystore.properties
+local.properties
+.env
+*demo*.html

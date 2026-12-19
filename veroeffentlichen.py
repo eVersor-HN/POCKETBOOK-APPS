@@ -13,7 +13,6 @@ import os, sys, json, subprocess
 HIER = os.path.dirname(os.path.abspath(__file__))
 PAKET = os.path.join(HIER, "paket")
 REPO = "eVersor-HN/POCKETBOOK-APPS"
-DATEIEN = ["PocketBook-Apps-DE.zip", "PocketBook-Apps-EN.zip", "PocketBook-Skripte.zip"]
 
 
 def gh(*args, eingabe=None):
@@ -27,13 +26,15 @@ def main():
     if len(sys.argv) < 2 or not sys.argv[1].startswith("v"):
         print(__doc__); return 1
     tag = sys.argv[1]
+    v = tag[1:]
+    DATEIEN = [f"POCKETBOOK-APPS-{v}-de.zip", f"POCKETBOOK-APPS-{v}-en.zip", f"POCKETBOOK-APPS-{v}-scripts.zip"]
     notizen = sys.argv[sys.argv.index("--notizen") + 1] if "--notizen" in sys.argv else None
     for f in DATEIEN:
         if not os.path.isfile(os.path.join(PAKET, f)):
             sys.exit(f"fehlt: paket/{f} (zuerst paketieren.py)")
 
     alte = json.loads(gh("api", f"repos/{REPO}/releases", "--paginate"))
-    befehl = ["release", "create", tag, "--repo", REPO, "--title", f"PocketBook Apps {tag}", "--latest"]
+    befehl = ["release", "create", tag, "--repo", REPO, "--title", f"POCKETBOOK-APPS {tag}", "--latest"]
     befehl += ["--notes-file", notizen] if notizen else ["--generate-notes"]
     befehl += [os.path.join(PAKET, f) for f in DATEIEN]
     print(gh(*befehl).strip())
